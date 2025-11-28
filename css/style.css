@@ -1,0 +1,146 @@
+*{
+    box-sizing: border-box;
+    
+}
+html, body { 
+    margin: 0; 
+    height: 100%;
+    padding: 0; 
+}
+img { max-width: 100%; height: auto; display: block; }
+
+
+.img1{
+    height: auto;
+}
+.center{
+    display: block;
+    margin: 0 auto ;
+    text-align: center;
+    width:500px ;
+
+
+}
+.iosbtn{
+    padding: 10px;
+    color: aliceblue;
+    background-color: rgb(37, 197, 143);
+    border-radius: 25px;
+    border: none;
+    width: 130px;
+    
+}
+.macbtn{
+    padding: 10px;
+    color: aliceblue;
+    background-color: rgb(96, 101, 160);
+    border-radius: 25px;
+    border: none;
+    width: 130px;
+}
+h5{
+    color: rgb(201, 198, 198);
+}
+.compdiv::after{
+    content: "";
+    display: block;
+    clear: both;
+
+}
+.compimg  {
+    float: left;     
+    width: 50%;
+    
+}
+.compimg img {
+    width: 100%; 
+    height: auto;
+    display: block;
+}
+.secondincompdiv{
+    float: left;     
+    width: 50%; 
+    padding: 30px 20px;
+}
+.imagec{
+    width: 100px;
+}
+
+/* .ipad{
+    width: 300px;
+    height: 300px;
+    text-align: center;
+    line-height: 300px; 
+
+}
+.ipad img{
+    display: inline-block; 
+    vertical-align: middle; 
+} */
+
+.threesections {
+    text-align: center;       
+}
+
+.onesection {
+    display: inline-block;     
+    width: 30%;                
+    vertical-align: top;       
+    margin: 0 1%;              
+    text-align: center;       
+}
+.onesection img {
+    display: block;            
+    margin: 0 auto 10px;      
+}
+.fiveimgs {
+    text-align: center;   
+    margin: 20px 0;
+}
+
+.fiveimgs img {
+    display: inline-block; 
+    width: 120px;          
+    margin: 0 10px;        
+}
+footer {
+    background-color: #f5f5f5;
+    padding: 20px;
+    text-align: center; 
+    /* height: 100px; */
+}
+/* .footer imagec{
+    width: 50Px;
+} */
+
+footer > div {
+    display: inline-block;
+    vertical-align: top;  
+    margin: 0 15px;       
+}
+.infooter h4 {
+    margin: 5px 0; 
+    color: gray;  
+}
+.social {
+    text-align: center;   
+}
+
+.social div {
+    display: inline-block;
+    margin: 0 5px;       
+}
+
+.social img {
+    width: 20px;          
+    vertical-align: middle;
+}
+.infooter{
+    width:150px;
+}
+h6{
+    color: rgb(176, 171, 171);
+}
+.imagecircle{
+    width: 70px;
+}
